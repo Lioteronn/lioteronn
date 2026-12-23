@@ -9,11 +9,28 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 const LOGIN = 'Lioteronn';
 const DAYS = 91;
 const INK = { title: '#ffffff', text: '#a9b8dd', faint: '#6b7aa6', grid: '#22305a', bar: '#38bdf8', idle: '#2a3a66' };
-const MONTHS = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+const LANGUAGES = {
+  '': {
+    separator: '.',
+    months: ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'],
+    year: 'contribuciones en el último año',
+    facts: ['días activos', 'días seguidos', 'en un solo día'],
+    chart: ['Contribuciones por día, últimas 13 semanas', 'Por día, últimas 13 semanas'],
+    name: (s, total) => `Actividad en GitHub: ${total} contribuciones en el último año, ${s.active} días activos y una racha de ${s.longest} días seguidos`,
+  },
+  '-en': {
+    separator: ',',
+    months: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+    year: 'contributions in the last year',
+    facts: ['active days', 'days in a row', 'in a single day'],
+    chart: ['Contributions per day, last 13 weeks', 'Per day, last 13 weeks'],
+    name: (s, total) => `GitHub activity: ${total} contributions in the last year, ${s.active} active days and a streak of ${s.longest} days in a row`,
+  },
+};
 const glyphs = JSON.parse(readFileSync(new URL('glyphs.json', import.meta.url), 'utf8'));
 
 const round = (v) => Number(v.toFixed(1));
-const thousands = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+const thousands = (n, separator) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, separator);
 
 function text(string, x, y, size, { weight = 'regular', fill = INK.text, anchor = 'start' } = {}) {
   const set = glyphs[weight];
@@ -58,7 +75,7 @@ function summary({ total, days }) {
 }
 
 /** Daily bars with a couple of guide lines, the months underneath and the best day labelled. */
-function chart(days, { x, y, width, height, label }) {
+function chart(days, months, { x, y, width, height, label }) {
   const top = Math.max(1, ...days.map((d) => d.contributionCount));
   const step = [5, 10, 25, 50, 100, 250, 500].find((s) => top / s <= 3) ?? 1000;
   const pitch = width / days.length;
@@ -75,7 +92,7 @@ function chart(days, { x, y, width, height, label }) {
     const tall = n ? Math.max(4, scale(n)) : 2;
     out.push(`<rect x="${round(left + 1)}" y="${round(y + height - tall)}" width="${round(bar)}" height="${round(tall)}" rx="${n ? round(Math.min(2.5, bar / 2)) : 1}" fill="${n ? INK.bar : INK.idle}"/>`);
     if (date.endsWith('-01') && left - last > label * 3) {
-      out.push(text(MONTHS[Number(date.slice(5, 7)) - 1], left, y + height + label * 1.55, label, { fill: INK.faint }));
+      out.push(text(months[Number(date.slice(5, 7)) - 1], left, y + height + label * 1.55, label, { fill: INK.faint }));
       last = left;
     }
   });
@@ -96,27 +113,31 @@ ${inside}
 const data = await calendar();
 const s = summary(data);
 const recent = data.days.slice(-DAYS);
-const name = `Actividad en GitHub: ${thousands(s.total)} contribuciones en el último año, ${s.active} días activos y una racha de ${s.longest} días seguidos`;
-const facts = [[s.active, 'días activos'], [s.longest, 'días seguidos'], [s.best, 'en un solo día']];
-
-const wide = card(1280, 330, name, [
-  text(thousands(s.total), 60, 138, 104, { weight: 'bold', fill: INK.title }),
-  text('contribuciones en el último año', 64, 184, 27),
-  ...facts.flatMap(([n, label], i) => [text(thousands(n), 64 + i * 172, 256, 42, { weight: 'bold', fill: INK.title }), text(label, 65 + i * 172, 287, 21)]),
-  text('Contribuciones por día, últimas 13 semanas', 672, 62, 21),
-  chart(recent, { x: 672, y: 106, width: 548, height: 150, label: 19 }),
-].join('\n'));
-
-const narrow = card(720, 660, name, [
-  text(thousands(s.total), 44, 138, 120, { weight: 'bold', fill: INK.title }),
-  text('contribuciones en el último año', 48, 188, 33),
-  ...facts.flatMap(([n, label], i) => [text(thousands(n), 48 + i * 216, 276, 52, { weight: 'bold', fill: INK.title }), text(label, 49 + i * 216, 313, 28)]),
-  text('Por día, últimas 13 semanas', 48, 394, 28),
-  chart(recent, { x: 96, y: 446, width: 576, height: 140, label: 26 }),
-].join('\n'));
-
 const folder = process.argv[2] ?? 'out';
 mkdirSync(folder, { recursive: true });
-writeFileSync(`${folder}/activity.svg`, wide);
-writeFileSync(`${folder}/activity-mobile.svg`, narrow);
-console.log(name);
+
+for (const [suffix, words] of Object.entries(LANGUAGES)) {
+  const total = thousands(s.total, words.separator);
+  const name = words.name(s, total);
+  const facts = [s.active, s.longest, s.best].map((n, i) => [thousands(n, words.separator), words.facts[i]]);
+
+  const wide = card(1280, 330, name, [
+    text(total, 60, 138, 104, { weight: 'bold', fill: INK.title }),
+    text(words.year, 64, 184, 27),
+    ...facts.flatMap(([n, label], i) => [text(n, 64 + i * 172, 256, 42, { weight: 'bold', fill: INK.title }), text(label, 65 + i * 172, 287, 21)]),
+    text(words.chart[0], 672, 62, 21),
+    chart(recent, words.months, { x: 672, y: 106, width: 548, height: 150, label: 19 }),
+  ].join('\n'));
+
+  const narrow = card(720, 660, name, [
+    text(total, 44, 138, 120, { weight: 'bold', fill: INK.title }),
+    text(words.year, 48, 188, 33),
+    ...facts.flatMap(([n, label], i) => [text(n, 48 + i * 216, 276, 52, { weight: 'bold', fill: INK.title }), text(label, 49 + i * 216, 313, 28)]),
+    text(words.chart[1], 48, 394, 28),
+    chart(recent, words.months, { x: 96, y: 446, width: 576, height: 140, label: 26 }),
+  ].join('\n'));
+
+  writeFileSync(`${folder}/activity${suffix}.svg`, wide);
+  writeFileSync(`${folder}/activity${suffix}-mobile.svg`, narrow);
+  console.log(name);
+}
