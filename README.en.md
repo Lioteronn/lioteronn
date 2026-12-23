@@ -6,11 +6,11 @@
 </picture></p>
 
 [![Email](https://img.shields.io/badge/Email-E5484D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alex.perez.informatica@gmail.com)
-[![Play Smash Volleyball](https://img.shields.io/badge/Play_Smash_Volleyball-10151F?style=for-the-badge&logo=roblox&logoColor=white)](https://www.roblox.com/games/125318153176634/)
+[![Play Smash Volleyball](https://img.shields.io/badge/Play_Smash_Volleyball-335FFF?style=for-the-badge&logo=roblox&logoColor=white)](https://www.roblox.com/games/125318153176634/)
 [![Fugaz Studios](https://img.shields.io/badge/Fugaz_Studios-7C5CFC?style=for-the-badge)](https://fugaz.games)
 [![Versión en español](https://img.shields.io/badge/Versi%C3%B3n_en_espa%C3%B1ol-475569?style=for-the-badge)](https://github.com/Lioteronn)
 
-**Backend and full-stack developer in Madrid.** I build servers, web apps and real-time multiplayer games. I work with AI agents every day: I give them tools, rules and tests, and I review what they deliver.
+**Backend and full-stack developer in Madrid.** I build servers, web apps and real-time multiplayer games. With Fugaz Studios I released Smash Volleyball, a Roblox game that had passed 11,000 visits a week after opening. I work with AI agents every day: I give them tools, rules and tests, and I review what they deliver.
 
 <p><picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Lioteronn/lioteronn/activity/activity-en-mobile.svg">
@@ -21,9 +21,9 @@
 
 **AI and agents**<br>
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![Codex](https://img.shields.io/badge/Codex-10151F?style=for-the-badge)
-![MCP](https://img.shields.io/badge/MCP-10151F?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-64748B?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-64748B?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-0F766E?style=for-the-badge&logo=langchain&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-327EFF?style=for-the-badge)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
@@ -39,7 +39,7 @@
 **Backend**<br>
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Django](https://img.shields.io/badge/Django-0C8A5B?style=for-the-badge&logo=django&logoColor=white)
 ![WebSocket](https://img.shields.io/badge/WebSocket-0EA5E9?style=for-the-badge)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black)
 
@@ -47,18 +47,18 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
-![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-E70488?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-4DABCF?style=for-the-badge&logo=numpy&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
 **Frontend and graphics**<br>
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-9135FF?style=for-the-badge&logo=vite&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-10151F?style=for-the-badge&logo=threedotjs&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-64748B?style=for-the-badge&logo=threedotjs&logoColor=white)
 ![WebGL2](https://img.shields.io/badge/WebGL2-990000?style=for-the-badge&logo=webgl&logoColor=white)
 
 **Infrastructure and testing**<br>
@@ -69,23 +69,25 @@
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
 
 **Games**<br>
-![Roblox](https://img.shields.io/badge/Roblox-10151F?style=for-the-badge&logo=roblox&logoColor=white)
+![Roblox](https://img.shields.io/badge/Roblox-335FFF?style=for-the-badge&logo=roblox&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
 
 ## AI agents
 
-I work with Claude Code and Codex, connected through MCP to GitHub, Roblox Studio and Blender. This is what I have set up for the Smash Volleyball team:
+I work with Claude Code, connected through MCP to GitHub, Roblox Studio and Blender, and with Codex. This is what I have set up for the Smash Volleyball team:
 
-- **A multi-agent audit.** Nine read-only agents go through the code, one per area. In about 40 minutes the first run produced 100 findings ranked by severity, each with a proposed fix. Two days later, 95 of them had a change on the main branch.
-- **A judge that is not the author.** The agent that builds a visual effect does not score it. Another one does, and it only sees the images, never the code. About 50 effects have been through that loop. It now ranks the new version, the previous one and the references blind, because a score out of 10 drifts even when the work stays the same.
+- **A multi-agent audit.** Nine read-only agents went through the code, one per area. In about 40 minutes they produced 100 findings ranked by severity, each with a proposed fix. Two days later, 95 of them had a change on the main branch.
+- **A judge that is not the author.** The agent that builds a visual effect does not score it. Another one does, working from the images and never seeing the code. About 50 effects have been through that loop. The judge now ranks the new version, the previous one and the references blind, because a score out of 10 drifts even when the work stays the same.
+- **Claims with evidence.** In the game reviews, every finding has to say how it was checked: by playing, measuring or reading the code. In one report, a second, independent pass re-read the 38 key claims at the source: 24 held up, 11 only in part and 3 did not.
 - **Agents inside automated pipelines.** For the game's artwork, Python writes the requests, Codex works through them in parallel and another step crops and packs the images.
-- **Skills and context.** I created 13 of the team's 33 skills and halved the entry text of 12, so the detail is only read when it is needed.
+- **Skills and context.** A skill is the set of instructions an agent loads for one kind of task. I created 13 of the team's 33 and cut the entry text of the six longest by 62%, so the detail is only read when it is needed.
 - **Limits outside the prompt.** A hook stops agents from publishing the game or restarting the servers from Roblox Studio.
-- **Claims with evidence.** Every statement an agent makes has to say how it was checked: by playing, measuring, reading the code or simulating.
 
-I run several tasks at once: each issue has its own branch, its own working copy (`git worktree`) and its own agent session.
+I run several tasks at once: when they go in parallel, each one has its own branch, its own working copy (`git worktree`) and its own agent session.
 
 ## Projects
+
+The code for all three games is private.
 
 ### Smash Volleyball
 
@@ -102,13 +104,13 @@ I run several tasks at once: each issue has its own branch, its own working copy
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-A volleyball game with powers for Roblox, **live and with more than 11,000 visits**. Matches go from 1v1 to 6v6, on keyboard, gamepad or phone. Four of us program it at Fugaz Studios. My part:
+A volleyball game with powers for Roblox, **released in December 2026**. Matches go from 1v1 to 6v6, on keyboard, gamepad or phone. Four of us write the code at Fugaz Studios. My part:
 
-- **Ball netcode.** A deterministic simulation at 240 steps per second, with an authoritative server. I also designed the network model that ranked matches use: in 208 simulated matches, with 40 to 300 ms of latency and up to 10% packet loss, the ball never jumped.
-- **Player saves.** I redesigned them so that a 12-player match uses about half of Roblox's write limit. Before that, it went over it.
-- **Game metrics.** Retention, active players and the new-player funnel, in SQL on DuckDB. A Python program checks them against simulated matches.
-- **Ranked play.** I started the ranks, the seasons and the hidden Elo rating.
-- **Continuous integration.** I set up formatting, static analysis, tests and the build in GitHub Actions.
+- **Ball netcode.** A deterministic simulation at 240 steps per second: the client predicts its own hit and the authoritative server validates it by rewinding. For ranked matches I designed a second model, with no rewinds: in 208 two-minute simulations between two bots, with 40 to 300 ms of latency and up to 10% packet loss, the ball never snapped to a new position. The trade-off is that players see their own hit leave a little over one round trip after the key press.
+- **Player saves.** I redesigned them so that a 12-player match makes less than half as many writes: from 209 to 91 per minute, measured in a simulation.
+- **Game metrics.** Retention, active players and the new-player funnel, in SQL on DuckDB. A Python program checks them against simulated players and sessions.
+- **Ranked play.** I built the first version of the ranks, the seasons and the hidden Elo rating.
+- **Continuous integration.** I set up formatting checks, static analysis, tests and builds in GitHub Actions.
 
 [Play on Roblox](https://www.roblox.com/games/125318153176634/) · [Game guide](https://svb.fugaz.games) · [Fugaz Studios](https://fugaz.games)
 
@@ -129,11 +131,11 @@ A volleyball game with powers for Roblox, **live and with more than 11,000 visit
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
 
-A trail game for the browser, for 1 to 16 players: you never stop moving, every ship leaves a trail, and whoever hits one is out. One computer hosts and everyone else joins with a link, with nothing to install. It is my own project, developed with AI agents. The code is private.
+A trail game for the browser, for 1 to 16 players: you never stop moving, every ship leaves a trail, and whoever hits one is out. One computer hosts and everyone else joins with a link, with nothing to install. It is my own project, developed with AI agents.
 
-- **The same match in every browser.** The server is authoritative and every client runs the same deterministic simulation, at 120 steps per second. Key presses travel over the network, not positions.
+- **The same match in every browser.** The server is authoritative and every client runs the same deterministic simulation, at 120 steps per second. Key presses travel over the network, not positions. Every half second a hash of the match is compared and, if a browser has drifted, it rebuilds the round.
 - **No input lag.** Client-side prediction with rollback: each browser runs ahead and, when a correction arrives, goes back and replays the steps.
-- **My own graphics engine** on WebGL2, and sound effects synthesised with Web Audio, with no libraries.
+- **My own graphics engine.** It draws with WebGL2, and the sound effects are synthesised with Web Audio, with no libraries.
 - **More than 1,500 automated tests.** Some of them run the server and several clients over a simulated network with delays, stalls and drops.
 
 ### Grupo B
@@ -141,7 +143,7 @@ A trail game for the browser, for 1 to 16 players: you never stop moving, every 
 <img src="img/grupo-b.webp" width="100%" alt="Grupo B: the same rally car at night in the snow, on a road by the sea and on a savannah track">
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-10151F?style=flat-square&logo=threedotjs&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-64748B?style=flat-square&logo=threedotjs&logoColor=white)
 ![GLSL](https://img.shields.io/badge/GLSL-5586A4?style=flat-square&logo=opengl&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
 ![WebSocket](https://img.shields.io/badge/WebSocket-0EA5E9?style=flat-square)
@@ -149,11 +151,11 @@ A trail game for the browser, for 1 to 16 players: you never stop moving, every 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 
-A 3D rally game set in the 80s for the browser, with 12 cars, 11 stages and online races for up to 8. It is in development; I am making it with another person and with AI agents. The code is private.
+A 3D rally game for the browser, set in the 1980s, with 12 cars, 8 rally stages, 3 rallycross circuits and online races for up to 8 players. It is in development; I am making it with another person and with AI agents.
 
 - **Custom driving physics.** Tyres, wheels and drivetrain are computed 960 times per second, on 11 different surfaces.
-- **Damage you can feel at the wheel.** 36 parts wear out or break, and the damage carries over to the next stage.
-- **Rivals with the same controls as a person.** They decide when to brake from the grip the tyre model gives them.
+- **Damage you can feel at the wheel.** There are 36 parts that can wear out or break, and the damage carries over to the next stage.
+- **Opponents that drive with the same controls as a player.** They work out when to brake from the grip the tyre model gives them.
 
 ### Used car valuation
 
@@ -161,23 +163,26 @@ A 3D rally game set in the 80s for the browser, with 12 cars, 11 stages and onli
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-0F766E?style=flat-square&logo=langchain&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-327EFF?style=flat-square)
 
-My master's thesis in Artificial Intelligence. It estimates the price of a used car from three sources at once:
+My master's thesis in Artificial Intelligence. It estimates the price of a used car from its data and a photo, and points out known faults for that make:
 
 - **The car's data.** A regression model gives the base price.
-- **A photo.** A pretrained image classifier scores the damage to the bodywork and takes its effect off the price.
-- **Known faults.** A semantic search finds the ones that affect that make and year among 20 sample technical bulletins.
+- **The photo.** A pretrained image classifier scores the damage to the bodywork, and the price is lowered accordingly.
+- **Known faults.** A semantic search over sample technical bulletins finds the ones that affect that make.
 
 It is a prototype: the cars, the prices and the test photos are synthetic.
 
-### Other projects
+### Servers and bots
 
-- **Discord bot for a volleyball league.** Teams, rosters and transfers approved by the player and an admin. ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![py-cord](https://img.shields.io/badge/py--cord-5865F2?style=flat-square&logo=discord&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-- **Sapphire Hotels.** Prototype of a booking site: a React client and a server that finds the free rooms with a single query. ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-- **[Suika for Android](https://github.com/Lioteronn/pixelated-suika-game).** A small fruit-merging game with physics. ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![libGDX](https://img.shields.io/badge/libGDX-E74A45?style=flat-square)
+- **API for offering and booking lessons.** Accounts, listings, sign-ups and messages, with JWT sessions, per-owner permissions and OpenAPI docs. It is a 2025 prototype: the server is mine, and two of us built the React Native app.<br>
+  ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-0C8A5B?style=flat-square&logo=django&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
+- **Sapphire Hotels.** Prototype of a booking site: a React client and a server that finds the available rooms with a single query.<br>
+  ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+- **Discord bot for a volleyball league.** Teams, rosters and transfers approved by the player and an admin.<br>
+  ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![py-cord](https://img.shields.io/badge/py--cord-5865F2?style=flat-square&logo=discord&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 ## Contact
 
-I am open to new opportunities: [alex.perez.informatica@gmail.com](mailto:alex.perez.informatica@gmail.com)
+I am open to roles in backend, AI agents and multiplayer games: [alex.perez.informatica@gmail.com](mailto:alex.perez.informatica@gmail.com)
