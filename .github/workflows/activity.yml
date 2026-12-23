@@ -1,0 +1,33 @@
+name: Activity card
+
+# Redraws the activity card of the profile once a day and publishes it on the `activity` branch,
+# which always holds a single commit, so the history of `main` stays clean.
+on:
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['stats/**', '.github/workflows/activity.yml']
+
+permissions:
+  contents: write
+
+concurrency: activity-card
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: node stats/card.mjs out
+      - name: Publish
+        working-directory: out
+        run: |
+          git init --quiet --initial-branch activity
+          git add .
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit --quiet --message 'Update the activity card'
+          git push --quiet --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" activity
