@@ -87,7 +87,7 @@ Llevo varias tareas a la vez: cuando van en paralelo, cada una tiene su rama, su
 
 ## Proyectos
 
-El código de los tres juegos es privado.
+El código de los cuatro juegos es privado.
 
 ### Smash Volleyball
 
@@ -156,6 +156,25 @@ Juego de rally en 3D para el navegador, ambientado en los años 80, con 12 coche
 - **Física de conducción propia.** Neumáticos, ruedas y transmisión se calculan 960 veces por segundo, sobre 11 superficies distintas.
 - **Averías que se notan al volante.** Hay 36 piezas que se desgastan o se rompen, y el daño pasa de un tramo al siguiente.
 - **Rivales con los mismos mandos que una persona.** Deciden cuándo frenar a partir del agarre que les da el modelo de neumático.
+
+### Pollonga
+
+<img src="img/pollonga.webp" width="100%" alt="Partida de Pollonga en el pabellón: un remate cruza la mesa y deja una estela azul">
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-64748B?style=flat-square&logo=threedotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WebSocket-0EA5E9?style=flat-square)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+
+Juego de ping-pong en primera persona para el navegador, con partidas en línea, torneos y espectadores. Está en desarrollo; es un proyecto propio, hecho con agentes de IA.
+
+- **El gesto decide el golpe.** No hay botón de golpear: la raqueta sigue al ratón, la velocidad del gesto da la fuerza y su dirección, el efecto.
+- **Física propia de la pelota.** Una simulación determinista a 1.000 pasos por segundo, que comparten el navegador y el servidor.
+- **Un solo archivo para jugar con amigos.** El ejecutable de Windows abre el puerto en el router, comprueba que se puede entrar y da el enlace de invitación.
 
 ### Tasación de coches usados
 

@@ -87,7 +87,7 @@ I run several tasks at once: when they go in parallel, each one has its own bran
 
 ## Projects
 
-The code for all three games is private.
+The code for all four games is private.
 
 ### Smash Volleyball
 
@@ -156,6 +156,25 @@ A 3D rally game for the browser, set in the 1980s, with 12 cars, 8 rally stages,
 - **Custom driving physics.** Tyres, wheels and drivetrain are computed 960 times per second, on 11 different surfaces.
 - **Damage you can feel at the wheel.** There are 36 parts that can wear out or break, and the damage carries over to the next stage.
 - **Opponents that drive with the same controls as a player.** They work out when to brake from the grip the tyre model gives them.
+
+### Pollonga
+
+<img src="img/pollonga.webp" width="100%" alt="A Pollonga match in the arena: a smash crosses the table and leaves a blue trail">
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-64748B?style=flat-square&logo=threedotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WebSocket-0EA5E9?style=flat-square)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+
+A first-person table tennis game for the browser, with online matches, tournaments and spectators. It is in development; it is a personal project, made with AI agents.
+
+- **Your gesture decides the shot.** There is no hit button: the racket follows the mouse, the speed of the gesture sets the power and its direction sets the spin.
+- **Custom ball physics.** A deterministic simulation at 1,000 steps per second, shared by the browser and the server.
+- **A single file to play with friends.** The Windows executable opens the port on the router, checks that people can get in and gives you the invitation link.
 
 ### Used car valuation
 
