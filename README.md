@@ -157,9 +157,9 @@ Juego de rally en 3D para el navegador, ambientado en los años 80, con 12 coche
 - **Averías que se notan al volante.** Hay 36 piezas que se desgastan o se rompen, y el daño pasa de un tramo al siguiente.
 - **Rivales con los mismos mandos que una persona.** Deciden cuándo frenar a partir del agarre que les da el modelo de neumático.
 
-### Pollonga
+### Magnus
 
-<img src="img/pollonga.webp" width="100%" alt="Partida de Pollonga en el pabellón: un remate cruza la mesa y deja una estela azul">
+<img src="img/magnus.webp" width="100%" alt="Partida de Magnus: un remate cruza la mesa y deja una estela azul">
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-64748B?style=flat-square&logo=threedotjs&logoColor=white)

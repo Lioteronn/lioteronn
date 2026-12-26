@@ -157,9 +157,9 @@ A 3D rally game for the browser, set in the 1980s, with 12 cars, 8 rally stages,
 - **Damage you can feel at the wheel.** There are 36 parts that can wear out or break, and the damage carries over to the next stage.
 - **Opponents that drive with the same controls as a player.** They work out when to brake from the grip the tyre model gives them.
 
-### Pollonga
+### Magnus
 
-<img src="img/pollonga.webp" width="100%" alt="A Pollonga match in the arena: a smash crosses the table and leaves a blue trail">
+<img src="img/magnus.webp" width="100%" alt="A Magnus match: a smash crosses the table and leaves a blue trail">
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-64748B?style=flat-square&logo=threedotjs&logoColor=white)
